@@ -3,3 +3,6 @@
 __pycache__/
 *.pyc
 barcode_cache.json
+company_cache.json
+research_logs.csv
+collected_images/
